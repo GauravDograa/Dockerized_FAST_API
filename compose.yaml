@@ -1,0 +1,20 @@
+services:
+  api:
+    image: gauravdograa/fastapi
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+
+  frontend:
+    image: gauravdograa/fastapi-frontend
+    build:
+      context: .
+      dockerfile: Dockerfile.frontend
+    environment:
+      API_URL: http://api:8000/predict
+    ports:
+      - "8501:8501"
+    depends_on:
+      - api

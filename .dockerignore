@@ -1,0 +1,15 @@
+myenv/
+__pycache__/
+*.py[cod]
+.Python
+.env
+.venv/
+venv/
+
+.git/
+.gitignore
+.dockerignore
+
+.ipynb_checkpoints/
+fastapi-mlmodel.ipynb
+content/
